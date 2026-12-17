@@ -16,9 +16,12 @@ A Java and MySQL based bank management system with smart monitoring features.
 ## Technologies
 Java, OOP, ArrayList, MySQL, JDBC, VS Code
 
-## How to Run
-1. Run `schema.sql` in MySQL.
-2. Add MySQL Connector/J to the project libraries.
-3. Set your MySQL password in `Account.java`.
-4. Run `Bank.java` first and create an account.
-5. Run `Dashboard.java` to view the dashboard.
+## ⚙️ Installation & Setup
+
+1. Clone or download this repository.
+2. Open the project in VS Code.
+3. Create a MySQL database.
+4. Configure your MySQL username and password in `Account.java`.
+5. Add MySQL Connector/J to the project libraries.
+6. Run `Bank.java` to create a new account.
+7. Run `Dashboard.java` to access the banking dashboard.
