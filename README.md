@@ -25,3 +25,9 @@ Java, OOP, ArrayList, MySQL, JDBC, VS Code
 5. Add MySQL Connector/J to the project libraries.
 6. Run `Bank.java` to create a new account.
 7. Run `Dashboard.java` to access the banking dashboard.
+## Author
+Rajan Chauhan
+
+B.Tech – Artificial Intelligence & Data Science
+
+Interested in Java Development, Data Structures & Algorithms, and Software Engineering.
